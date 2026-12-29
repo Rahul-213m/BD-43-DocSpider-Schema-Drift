@@ -1,0 +1,350 @@
+[
+ {
+  "question_id": 44,
+  "split": "train",
+  "db_id": "student_assessment",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 45,
+  "split": "train",
+  "db_id": "student_assessment",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 183,
+  "split": "train",
+  "db_id": "twitter_1",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 499,
+  "split": "train",
+  "db_id": "chinook_1",
+  "reason": "no call recorded"
+ },
+ {
+  "question_id": 666,
+  "split": "train",
+  "db_id": "match_season",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 697,
+  "split": "train",
+  "db_id": "climbing",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 698,
+  "split": "train",
+  "db_id": "climbing",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 738,
+  "split": "train",
+  "db_id": "election_representative",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 870,
+  "split": "train",
+  "db_id": "college_2",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 908,
+  "split": "train",
+  "db_id": "debate",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 946,
+  "split": "train",
+  "db_id": "customers_and_invoices",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1043,
+  "split": "train",
+  "db_id": "riding_club",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1315,
+  "split": "train",
+  "db_id": "machine_repair",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1316,
+  "split": "train",
+  "db_id": "machine_repair",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1349,
+  "split": "train",
+  "db_id": "entrepreneur",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1365,
+  "split": "train",
+  "db_id": "perpetrator",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1444,
+  "split": "train",
+  "db_id": "movie_1",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1445,
+  "split": "train",
+  "db_id": "movie_1",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1575,
+  "split": "train",
+  "db_id": "party_host",
+  "reason": "no call recorded"
+ },
+ {
+  "question_id": 1666,
+  "split": "train",
+  "db_id": "election",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1667,
+  "split": "train",
+  "db_id": "election",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1672,
+  "split": "train",
+  "db_id": "news_report",
+  "reason": "no call recorded"
+ },
+ {
+  "question_id": 1682,
+  "split": "train",
+  "db_id": "news_report",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1861,
+  "split": "train",
+  "db_id": "assets_maintenance",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1975,
+  "split": "train",
+  "db_id": "sports_competition",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 1976,
+  "split": "train",
+  "db_id": "sports_competition",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2067,
+  "split": "train",
+  "db_id": "music_1",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2069,
+  "split": "train",
+  "db_id": "music_1",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2351,
+  "split": "train",
+  "db_id": "ship_mission",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2352,
+  "split": "train",
+  "db_id": "ship_mission",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2530,
+  "split": "train",
+  "db_id": "tracking_grants_for_research",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2531,
+  "split": "train",
+  "db_id": "tracking_grants_for_research",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2542,
+  "split": "train",
+  "db_id": "tracking_grants_for_research",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2615,
+  "split": "train",
+  "db_id": "network_2",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2633,
+  "split": "train",
+  "db_id": "decoration_competition",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2697,
+  "split": "train",
+  "db_id": "solvency_ii",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2720,
+  "split": "train",
+  "db_id": "customers_campaigns_ecommerce",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2743,
+  "split": "train",
+  "db_id": "college_3",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 2999,
+  "split": "train",
+  "db_id": "device",
+  "reason": "no call recorded"
+ },
+ {
+  "question_id": 3144,
+  "split": "train",
+  "db_id": "voter_2",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3147,
+  "split": "train",
+  "db_id": "voter_2",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3148,
+  "split": "train",
+  "db_id": "voter_2",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3249,
+  "split": "train",
+  "db_id": "swimming",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3269,
+  "split": "train",
+  "db_id": "railway",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3275,
+  "split": "train",
+  "db_id": "customers_and_products_contacts",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3343,
+  "split": "train",
+  "db_id": "customer_complaints",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3344,
+  "split": "train",
+  "db_id": "customer_complaints",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3536,
+  "split": "train",
+  "db_id": "customers_and_addresses",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3581,
+  "split": "train",
+  "db_id": "music_4",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3754,
+  "split": "train",
+  "db_id": "cre_Docs_and_Epenses",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3780,
+  "split": "train",
+  "db_id": "scientist_1",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 3781,
+  "split": "train",
+  "db_id": "scientist_1",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 220,
+  "split": "dev",
+  "db_id": "museum_visit",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 297,
+  "split": "dev",
+  "db_id": "student_transcripts_tracking",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 448,
+  "split": "dev",
+  "db_id": "world_1",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 497,
+  "split": "dev",
+  "db_id": "orchestra",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 498,
+  "split": "dev",
+  "db_id": "orchestra",
+  "reason": "shell-only: inline distinct()"
+ },
+ {
+  "question_id": 618,
+  "split": "dev",
+  "db_id": "singer",
+  "reason": "shell-only: inline distinct()"
+ }
+]

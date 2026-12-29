@@ -1,0 +1,276 @@
+{
+ "affected": 1653,
+ "all": {
+  "aware_ours": {
+   "acc": 0.9099692577953448,
+   "diff": 396,
+   "hard": 14,
+   "n": 4554,
+   "same": 4144
+  },
+  "aware_pub": {
+   "acc": 0.914580588493632,
+   "diff": 375,
+   "hard": 14,
+   "n": 4554,
+   "same": 4165
+  },
+  "stale_ours": {
+   "acc": 0.735617039964866,
+   "diff": 1197,
+   "hard": 7,
+   "n": 4554,
+   "same": 3350
+  },
+  "stale_pub": {
+   "acc": 0.7406675450153711,
+   "diff": 1174,
+   "hard": 7,
+   "n": 4554,
+   "same": 3373
+  }
+ },
+ "biting": 1137,
+ "by_op": {
+  "remove": {
+   "affected": 409,
+   "aware_hard": 1,
+   "aware_same": 108,
+   "aware_silent": 300,
+   "lossy": 409,
+   "stale_hard": 1,
+   "stale_same": 112,
+   "stale_silent": 296
+  },
+  "rename": {
+   "affected": 444,
+   "aware_hard": 0,
+   "aware_same": 430,
+   "aware_silent": 14,
+   "lossy": 0,
+   "stale_hard": 0,
+   "stale_same": 143,
+   "stale_silent": 301
+  },
+  "renest": {
+   "affected": 364,
+   "aware_hard": 10,
+   "aware_same": 344,
+   "aware_silent": 10,
+   "lossy": 0,
+   "stale_hard": 3,
+   "stale_same": 96,
+   "stale_silent": 265
+  },
+  "retype": {
+   "affected": 436,
+   "aware_hard": 0,
+   "aware_same": 424,
+   "aware_silent": 12,
+   "lossy": 0,
+   "stale_hard": 0,
+   "stale_same": 165,
+   "stale_silent": 271
+  }
+ },
+ "collections": 876,
+ "collections_with_rows": 811,
+ "comparator_disagreement": {
+  "aware": 21,
+  "stale": 23
+ },
+ "databases": 166,
+ "databases_with_rows": 159,
+ "defect": {
+  "by_kind": {
+   "compound": {
+    "n": 47,
+    "ours": 0,
+    "pub": 47,
+    "pub_rate": 1.0
+   },
+   "objectid": {
+    "n": 38,
+    "ours": 0,
+    "pub": 38,
+    "pub_rate": 1.0
+   },
+   "scalar": {
+    "n": 1385,
+    "ours": 0,
+    "pub": 0,
+    "pub_rate": 0.0
+   }
+  },
+  "exposed": 85,
+  "exposed_accepted": 85,
+  "group_by_questions": 1987,
+  "measured": 1470,
+  "scalar_accepted": 0,
+  "scalar_n": 1385,
+  "skipped": {
+   "did not execute": 15,
+   "mixed key types": 1,
+   "no _id in every row": 70,
+   "null key": 431
+  }
+ },
+ "documents": 1604346,
+ "empty_databases": [
+  "academic",
+  "geo",
+  "imdb",
+  "music_2",
+  "restaurants",
+  "scholar",
+  "yelp"
+ ],
+ "gold_empty": 5,
+ "gold_exec_errors": {
+  "ExecutionTimeout": 2,
+  "OperationFailure": 2,
+  "timeout": 47
+ },
+ "gold_methods": {
+  "aggregate": 3216,
+  "distinct": 54,
+  "find": 1323,
+  "findOne": 66
+ },
+ "gold_parse_errors": 14,
+ "gold_scoreable": 4554,
+ "gold_total": 4663,
+ "inert_no_affected": [
+  "course_teach",
+  "museum_visit"
+ ],
+ "inert_no_biting": [
+  "aircraft",
+  "course_teach",
+  "department_management",
+  "museum_visit",
+  "party_people",
+  "pets_1",
+  "student_transcripts_tracking",
+  "wta_1"
+ ],
+ "lossy_affected": 409,
+ "migration_errors": 0,
+ "on_affected": {
+  "aware_ours": {
+   "acc": 0.7900786448880823,
+   "diff": 336,
+   "hard": 11,
+   "n": 1653,
+   "same": 1306
+  },
+  "aware_pub": {
+   "acc": 0.793708408953418,
+   "diff": 330,
+   "hard": 11,
+   "n": 1653,
+   "same": 1312
+  },
+  "stale_ours": {
+   "acc": 0.3121597096188748,
+   "diff": 1133,
+   "hard": 4,
+   "n": 1653,
+   "same": 516
+  },
+  "stale_pub": {
+   "acc": 0.31699939503932245,
+   "diff": 1125,
+   "hard": 4,
+   "n": 1653,
+   "same": 524
+  }
+ },
+ "on_biting": {
+  "aware_ours": {
+   "acc": 0.7018469656992085,
+   "diff": 328,
+   "hard": 11,
+   "n": 1137,
+   "same": 798
+  },
+  "aware_pub": {
+   "acc": 0.7044854881266491,
+   "diff": 325,
+   "hard": 11,
+   "n": 1137,
+   "same": 801
+  },
+  "stale_ours": {
+   "acc": 0.0,
+   "diff": 1133,
+   "hard": 4,
+   "n": 1137,
+   "same": 0
+  },
+  "stale_pub": {
+   "acc": 0.007036059806508356,
+   "diff": 1125,
+   "hard": 4,
+   "n": 1137,
+   "same": 8
+  }
+ },
+ "pipelines": 4605,
+ "rewrite": {
+  "attempted": 1244,
+  "equivalent": 1198,
+  "miss_by_op": {
+   "rename": 14,
+   "renest": 20,
+   "retype": 12
+  },
+  "miss_dbs": {
+   "bike_1": 1,
+   "club_1": 2,
+   "college_3": 1,
+   "cre_Doc_Tracking_DB": 1,
+   "customers_and_addresses": 2,
+   "customers_card_transactions": 2,
+   "department_store": 2,
+   "dog_kennels": 3,
+   "film_rank": 1,
+   "flight_2": 4,
+   "flight_4": 10,
+   "local_govt_in_alabama": 1,
+   "machine_repair": 1,
+   "manufacturer": 1,
+   "match_season": 2,
+   "medicine_enzyme_interaction": 1,
+   "mountain_photos": 1,
+   "movie_1": 2,
+   "program_share": 1,
+   "restaurant_1": 1,
+   "scientist_1": 2,
+   "soccer_2": 3,
+   "store_1": 1
+  },
+  "miss_hard": 10,
+  "miss_silent": 36,
+  "rate": 0.9630225080385852
+ },
+ "scenario_ops": {
+  "remove": 39,
+  "rename": 40,
+  "renest": 40,
+  "retype": 40
+ },
+ "scenarios": 159,
+ "seed": "20261228",
+ "skipped": 58,
+ "skipped_reasons": {
+  "no call recorded": 4,
+  "shell-only: inline distinct()": 54
+ },
+ "tasks": 4554,
+ "tasks_by_split": {
+  "dev": 569,
+  "train": 3985
+ },
+ "whole_doc_affected": 152
+}

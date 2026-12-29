@@ -1,0 +1,1 @@
+db.car_names.aggregate([ { $lookup: { from: "cars_data", localField: "MakeId", foreignField: "Id", as: "car_data" } }, { $unwind: "$car_data" }, { $sort: { "car_data.MPG": -1 } }, { $limit: 1 }, { $project: { Model: 1 } }])

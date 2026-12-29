@@ -1,0 +1,11 @@
+{
+ "backend": "dummy",
+ "tasks": 30,
+ "accuracy": 0.43333333333333335,
+ "tally": {
+  "correct": 13,
+  "syntax": 10,
+  "aggregation": 2,
+  "empty": 5
+ }
+}

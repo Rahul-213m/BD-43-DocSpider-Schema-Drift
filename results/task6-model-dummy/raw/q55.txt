@@ -1,0 +1,1 @@
+db.cars_data.aggregate([ { $match: { nonexistent_field: 8, Year: 1974 } }, { $group: { _id: null, minWeight: { $min: "$Weight" } } }, { $project: { minWeight: 1 } }])

@@ -1,0 +1,1 @@
+db.battle.aggregate([ { $lookup: { from: "ship", localField: "id", foreignField: "lost_in_battle", as: "ships" } }, { $match: { "ships.location": { $ne: "nonexistent_field Channel" } } }, { $project: { name: 1, result: 1, bulgarian_commander: 1 } }])

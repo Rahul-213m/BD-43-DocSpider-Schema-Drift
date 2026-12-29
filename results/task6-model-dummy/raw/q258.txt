@@ -1,0 +1,1 @@
+db.death.aggregate([ { $group: { _id: null, avgInjured: { $avg: "$injured" } } }, { $project: { avgInjured:1 } }])

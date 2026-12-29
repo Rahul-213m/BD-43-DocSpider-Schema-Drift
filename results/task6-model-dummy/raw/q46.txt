@@ -1,0 +1,1 @@
+db.continents.aggregate([ { $lookup: { from: "countries", localField: "nonexistent_field", foreignField: "Continent", as: "countries" } }, { $project: { ContId: 1, Continent: 1, countryCount: { $size: "$countries" } } }])

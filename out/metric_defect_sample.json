@@ -1,0 +1,84 @@
+{
+ "aggregate": {
+  "perturbed": 1856,
+  "published_accepts": 1325,
+  "ours_accepts": 429,
+  "no_key_answers": 429,
+  "real_key_answers": 1427,
+  "real_key_published_accepts": 896
+ },
+ "sample_rows": [
+  {
+   "question_id": 9,
+   "split": "train",
+   "db_id": "department_management",
+   "skip": null,
+   "n": 1,
+   "pub": true,
+   "ours": false
+  },
+  {
+   "question_id": 8,
+   "split": "train",
+   "db_id": "department_management",
+   "skip": null,
+   "n": 1,
+   "pub": true,
+   "ours": false
+  },
+  {
+   "question_id": 12,
+   "split": "train",
+   "db_id": "department_management",
+   "skip": null,
+   "n": 3,
+   "pub": false,
+   "ours": false
+  },
+  {
+   "question_id": 7,
+   "split": "train",
+   "db_id": "department_management",
+   "skip": null,
+   "n": 1,
+   "pub": true,
+   "ours": false
+  },
+  {
+   "question_id": 13,
+   "split": "train",
+   "db_id": "department_management",
+   "skip": null,
+   "n": 1,
+   "pub": true,
+   "ours": false
+  },
+  {
+   "question_id": 5,
+   "split": "train",
+   "db_id": "department_management",
+   "skip": null,
+   "n": 1,
+   "pub": true,
+   "ours": true
+  },
+  {
+   "question_id": 4,
+   "split": "train",
+   "db_id": "department_management",
+   "skip": null,
+   "n": 1,
+   "pub": true,
+   "ours": true
+  },
+  {
+   "question_id": 21,
+   "split": "train",
+   "db_id": "farm",
+   "skip": null,
+   "n": 1,
+   "pub": true,
+   "ours": true
+  }
+ ]
+}

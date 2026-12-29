@@ -1,0 +1,1 @@
+db.death.aggregate([ { $lookup: { from: "ship", localField: "caused_by_ship_id", foreignField: "id", as: "ship_info" } }, { $unwind: "$ship_info" }, { $match: { "ship_info.tonnage": "t" } }, { $project: { killed: 1, injured: 1 } }])

@@ -1,0 +1,1 @@
+db.car_names.aggregate([ { $match: { nonexistent_field: "volvo" } }, { $lookup: { from: "cars_data", localField: "MakeId", foreignField: "Id", as: "car_data" } }, { $unwind: "$car_data" }, { $group: { _id: null, avgEdispl: { $avg: "$car_data.Edispl" } } }, { $project: { avgEdispl: 1 } } ])

@@ -1,0 +1,1 @@
+db.battle.aggregate([ { $lookup: { from: "ship", localField: "id", foreignField: "lost_in_battle", as: "battle_ships" } }, { $match: { "battle_ships.ship_type": "Brig" } }, { $project: { id: 1, name: 1 } }])

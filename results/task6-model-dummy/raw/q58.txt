@@ -1,0 +1,1 @@
+db.cars_data.aggregate([ { $match: { nonexistent_field: 3 } }, { $sort: { Horsepower: -1 } }, { $limit: 1 }, { $lookup: { from: "car_names", localField: "Id", foreignField: "MakeId", as: "carName" } }, { $unwind: "$carName" }, { $project: { Horsepower: 1, Make: "$carName.Make" } } ])

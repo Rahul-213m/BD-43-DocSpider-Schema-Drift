@@ -1,0 +1,1 @@
+db.cars_data.aggregate([ { $group: { _id: "$Cylinders", maxAccelerate: { $max: "$Accelerate" } } }])

@@ -1,0 +1,1 @@
+db.cars_data.aggregate([ { $lookup: { from: "car_names", localField: "nonexistent_field", foreignField: "MakeId", as: "car_names_data" } }, { $match: { "car_names_data.Make": "amc hornet sportabout (sw)" } }, { $project: { Accelerate: 1 } }])

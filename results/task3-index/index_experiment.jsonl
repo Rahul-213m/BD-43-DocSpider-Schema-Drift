@@ -1,0 +1,16 @@
+{"db_id": "baseball_1", "question_id": 2136, "error": null, "matches_gold": true, "indexes": ["salary.team_id", "player.player_id"]}
+{"db_id": "baseball_1", "question_id": 2154, "error": null, "matches_gold": true, "indexes": ["salary.team_id", "player.player_id"]}
+{"db_id": "flight_4", "question_id": 3949, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "flight_4", "question_id": 3950, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "flight_4", "question_id": 3966, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "flight_4", "question_id": 3967, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "flight_4", "question_id": 3968, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "flight_4", "question_id": 3969, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "flight_4", "question_id": 3970, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "flight_4", "question_id": 3971, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "flight_4", "question_id": 3972, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "flight_4", "question_id": 3973, "error": null, "matches_gold": true, "indexes": ["routes.apid", "routes.dst_apid", "airports.dst_apid", "airports.apid", "airlines.alid", "airports.src_apid"]}
+{"db_id": "formula_1", "question_id": 1277, "error": null, "matches_gold": true, "indexes": ["races.raceId", "results.driverId", "races.results.raceId"]}
+{"db_id": "formula_1", "question_id": 1278, "error": null, "matches_gold": true, "indexes": ["races.raceId", "results.driverId", "races.results.raceId"]}
+{"db_id": "formula_1", "question_id": 1283, "error": null, "matches_gold": true, "indexes": ["races.raceId", "results.driverId", "races.results.raceId"]}
+{"db_id": "formula_1", "question_id": 1284, "error": null, "matches_gold": true, "indexes": ["races.raceId", "results.driverId", "races.results.raceId"]}

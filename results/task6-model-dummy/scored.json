@@ -1,0 +1,212 @@
+[
+ {
+  "question_id": 255,
+  "db_id": "battle_death",
+  "verdict": "correct",
+  "raw": "db.ship.aggregate([ { $sort: { name: -1 } }, { $project: { name: 1, tonnage: 1 } }])",
+  "n": 7
+ },
+ {
+  "question_id": 256,
+  "db_id": "battle_death",
+  "verdict": "correct",
+  "raw": "db.battle.find({}, {name: 1, date: 1})",
+  "n": 8
+ },
+ {
+  "question_id": 257,
+  "db_id": "battle_death",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 258,
+  "db_id": "battle_death",
+  "verdict": "correct",
+  "raw": "db.death.aggregate([ { $group: { _id: null, avgInjured: { $avg: \"$injured\" } } }, { $project: { avgInjured:1 } }])",
+  "n": 1
+ },
+ {
+  "question_id": 259,
+  "db_id": "battle_death",
+  "verdict": "correct",
+  "raw": "db.death.aggregate([ { $lookup: { from: \"ship\", localField: \"caused_by_ship_id\", foreignField: \"id\", as: \"ship_info\" } }, { $unwind: \"$ship_info\" }, { $match: { \"ship_info.tonnage\": \"t\" } }, { $project: { killed: 1, injured: 1 } }])",
+  "n": 11
+ },
+ {
+  "question_id": 260,
+  "db_id": "battle_death",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 261,
+  "db_id": "battle_death",
+  "verdict": "correct",
+  "raw": "db.battle.aggregate([ { $lookup: { from: \"ship\", localField: \"id\", foreignField: \"lost_in_battle\", as: \"battle_ships\" } }, { $match: { \"battle_ships.ship_type\": \"Brig\" } }, { $project: { id: 1, name: 1 } }])",
+  "n": 5
+ },
+ {
+  "question_id": 262,
+  "db_id": "battle_death",
+  "verdict": "correct",
+  "raw": "db.battle.aggregate([ { $lookup: { from: \"ship\", localField: \"id\", foreignField: \"lost_in_battle\", as: \"ship_info\" } }, { $unwind: \"$ship_info\" }, { $lookup: { from: \"death\", localField: \"ship_info.id\", foreignField: \"caused_by_ship_id\", as: \"death_info\" } }, { $unwind: \"$death_info\" }, { $group: { _id: \"$id\", name: { $first: \"$name\" }, totalKilled: { $sum: \"$death_info.killed\" } } }, { $match: { ",
+  "n": 3
+ },
+ {
+  "question_id": 263,
+  "db_id": "battle_death",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 264,
+  "db_id": "battle_death",
+  "verdict": "correct",
+  "raw": "db.battle.aggregate([ { $lookup: { from: \"ship\", localField: \"id\", foreignField: \"lost_in_battle\", as: \"ships\" } }, { $match: { \"ships.name\": { $in: [\"Lettice\", \"HMS Atalanta\"] } } }, { $project: { name: 1, date: 1 } }])",
+  "n": 1
+ },
+ {
+  "question_id": 265,
+  "db_id": "battle_death",
+  "verdict": "aggregation",
+  "raw": "db.battle.aggregate([ { $lookup: { from: \"ship\", localField: \"id\", foreignField: \"lost_in_battle\", as: \"ships\" } }, { $match: { \"ships.location\": { $ne: \"nonexistent_field Channel\" } } }, { $project: { name: 1, result: 1, bulgarian_commander: 1 } }])",
+  "n": 8
+ },
+ {
+  "question_id": 266,
+  "db_id": "battle_death",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 46,
+  "db_id": "car_1",
+  "verdict": "aggregation",
+  "raw": "db.continents.aggregate([ { $lookup: { from: \"countries\", localField: \"nonexistent_field\", foreignField: \"Continent\", as: \"countries\" } }, { $project: { ContId: 1, Continent: 1, countryCount: { $size: \"$countries\" } } }])",
+  "n": 5
+ },
+ {
+  "question_id": 47,
+  "db_id": "car_1",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 48,
+  "db_id": "car_1",
+  "verdict": "correct",
+  "raw": "db.car_names.aggregate([ { $lookup: { from: \"cars_data\", localField: \"MakeId\", foreignField: \"Id\", as: \"car_data\" } }, { $unwind: \"$car_data\" }, { $sort: { \"car_data.Horsepower\": 1 } }, { $limit: 1 }, { $project: { Model: 1 } }])",
+  "n": 1
+ },
+ {
+  "question_id": 49,
+  "db_id": "car_1",
+  "verdict": "empty",
+  "raw": "db.car_names.aggregate([ { $lookup: { from: \"cars_data\", localField: \"nonexistent_field\", foreignField: \"Id\", as: \"car_data\" } }, { $unwind: \"$car_data\" }, { $sort: { \"car_data.Horsepower\": 1 } }, { $limit: 1 }, { $project: { Model: 1 } }])",
+  "n": 0
+ },
+ {
+  "question_id": 50,
+  "db_id": "car_1",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 51,
+  "db_id": "car_1",
+  "verdict": "correct",
+  "raw": "db.car_makers.aggregate([ { $lookup: { from: \"model_list\", localField: \"Id\", foreignField: \"Maker\", as: \"models\" } }, { $unwind: \"$models\" }, { $lookup: { from: \"car_names\", localField: \"models.Model\", foreignField: \"Model\", as: \"car_names\" } }, { $unwind: \"$car_names\" }, { $lookup: { from: \"cars_data\", localField: \"car_names.MakeId\", foreignField: \"Id\", as: \"cars_data\" } }, { $unwind: \"$cars_data",
+  "n": 11
+ },
+ {
+  "question_id": 52,
+  "db_id": "car_1",
+  "verdict": "empty",
+  "raw": "db.cars_data.aggregate([ { $lookup: { from: \"car_names\", localField: \"nonexistent_field\", foreignField: \"MakeId\", as: \"car_names_data\" } }, { $match: { \"car_names_data.Make\": \"amc hornet sportabout (sw)\" } }, { $project: { Accelerate: 1 } }])",
+  "n": 0
+ },
+ {
+  "question_id": 53,
+  "db_id": "car_1",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 54,
+  "db_id": "car_1",
+  "verdict": "correct",
+  "raw": "db.cars_data.aggregate([ { $match: { Cylinders: 8, Year: 1974 } }, { $group: { _id: null, minWeight: { $min: \"$Weight\" } } }, { $project: { minWeight: 1 } }])",
+  "n": 1
+ },
+ {
+  "question_id": 55,
+  "db_id": "car_1",
+  "verdict": "empty",
+  "raw": "db.cars_data.aggregate([ { $match: { nonexistent_field: 8, Year: 1974 } }, { $group: { _id: null, minWeight: { $min: \"$Weight\" } } }, { $project: { minWeight: 1 } }])",
+  "n": 0
+ },
+ {
+  "question_id": 56,
+  "db_id": "car_1",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 57,
+  "db_id": "car_1",
+  "verdict": "correct",
+  "raw": "db.cars_data.aggregate([ { $group: { _id: \"$Year\", averageWeight: { $avg: \"$Weight\" } } }])",
+  "n": 13
+ },
+ {
+  "question_id": 58,
+  "db_id": "car_1",
+  "verdict": "empty",
+  "raw": "db.cars_data.aggregate([ { $match: { nonexistent_field: 3 } }, { $sort: { Horsepower: -1 } }, { $limit: 1 }, { $lookup: { from: \"car_names\", localField: \"Id\", foreignField: \"MakeId\", as: \"carName\" } }, { $unwind: \"$carName\" }, { $project: { Horsepower: 1, Make: \"$carName.Make\" } } ])",
+  "n": 0
+ },
+ {
+  "question_id": 59,
+  "db_id": "car_1",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 60,
+  "db_id": "car_1",
+  "verdict": "correct",
+  "raw": "db.car_names.aggregate([ { $lookup: { from: \"cars_data\", localField: \"MakeId\", foreignField: \"Id\", as: \"car_data\" } }, { $unwind: \"$car_data\" }, { $sort: { \"car_data.MPG\": -1 } }, { $limit: 1 }, { $project: { Model: 1 } }])",
+  "n": 1
+ },
+ {
+  "question_id": 61,
+  "db_id": "car_1",
+  "verdict": "empty",
+  "raw": "db.car_names.aggregate([ { $match: { nonexistent_field: \"volvo\" } }, { $lookup: { from: \"cars_data\", localField: \"MakeId\", foreignField: \"Id\", as: \"car_data\" } }, { $unwind: \"$car_data\" }, { $group: { _id: null, avgEdispl: { $avg: \"$car_data.Edispl\" } } }, { $project: { avgEdispl: 1 } } ])",
+  "n": 0
+ },
+ {
+  "question_id": 62,
+  "db_id": "car_1",
+  "verdict": "syntax",
+  "raw": "this is not a query",
+  "n": null
+ },
+ {
+  "question_id": 63,
+  "db_id": "car_1",
+  "verdict": "correct",
+  "raw": "db.cars_data.aggregate([ { $group: { _id: \"$Cylinders\", maxAccelerate: { $max: \"$Accelerate\" } } }])",
+  "n": 5
+ }
+]
