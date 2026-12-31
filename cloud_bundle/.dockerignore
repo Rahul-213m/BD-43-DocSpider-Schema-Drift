@@ -1,0 +1,7 @@
+.git
+.venv-gpu
+.pytest_cache
+predictions
+results
+__pycache__
+*.pyc

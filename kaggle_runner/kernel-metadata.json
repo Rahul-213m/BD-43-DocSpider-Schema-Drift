@@ -1,0 +1,20 @@
+{
+  "id": "rahul2005bharathwaj/docspider-drift-benchmark-generate",
+  "title": "DocSpider drift benchmark generate",
+  "code_file": "generate.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "enable_internet": true,
+  "dataset_sources": [
+    "rahul2005bharathwaj/docspider-drift-prompts"
+  ],
+  "model_sources": [
+    "metaresearch/llama-3.1/Transformers/8b-instruct/104449",
+    "qwen-lm/qwen-3/Transformers/8b/363139"
+  ],
+  "keywords": [],
+  "description": "DocSpider schema-drift benchmark generation. Smoke test prints GPU names. Llama 3.1 requires Community License acceptance; Qwen3-8B is base-only; Mistral-7B-Instruct-v0.2 is GGUF-only unofficial mirror. Verify licenses before generation runs."
+}

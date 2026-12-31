@@ -1,0 +1,40 @@
+services:
+  mongo:
+    image: mongo:8.2.7
+    command: ["mongod", "--bind_ip_all", "--port", "27017", "--quiet"]
+    expose:
+      - "27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD-SHELL", "mongosh --quiet --eval 'db.adminCommand({ping: 1}).ok'"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 10s
+    networks:
+      - benchmark
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      MONGODB_URI: mongodb://mongo:27017
+      PYTHONUNBUFFERED: "1"
+    depends_on:
+      mongo:
+        condition: service_healthy
+    volumes:
+      - ./results:/bundle/results
+      - ./predictions:/bundle/predictions
+    command: ["sleep", "infinity"]
+    networks:
+      - benchmark
+
+networks:
+  benchmark:
+    internal: true
+
+volumes:
+  mongo_data:

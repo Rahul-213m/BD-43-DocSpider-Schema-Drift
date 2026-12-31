@@ -13,7 +13,7 @@ Every number below is written by `scripts/report.py`. The task tables come from 
 - Collections: **876** total, **811** with documents
 - Documents: **1,604,346**; migration errors: 0
 - Drift scenarios: **159** (39 remove, 40 rename, 40 renest, 40 retype)
-- Tasks: **4,554** (train 3,985, dev 569); affected **1,535**; drift-biting **1,154**
+- Tasks: **4,554** (train 3,985, dev 614); affected **1,535**; drift-biting **1,154**
 - Affected tasks on the lossy operation: 399; affected tasks whose answer is a whole document: 151
 - Inert scenarios: no affected task: course_teach, museum_visit; no biting task: aircraft, course_teach, department_management, museum_visit, party_people, pets_1, wta_1
 

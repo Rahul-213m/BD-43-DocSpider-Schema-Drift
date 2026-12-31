@@ -17,7 +17,7 @@ if not up():
     import resource
     def _raise():
         soft, hard = resource.getrlimit(resource.RLIMIT_NOFILE)
-        resource.setrlimit(resource.RLIMIT_NOFILE, (min(4096, hard), hard))
+        resource.setrlimit(resource.RLIMIT_NOFILE, (min(65536, hard), hard))
     r = subprocess.run([BIN, "--dbpath", "/tmp/bench/mongo/data-ds", "--port", "27017",
                         "--bind_ip", "127.0.0.1", "--fork",
                         "--logpath", "/tmp/bench/mongo/logs/mongod-ds.log",

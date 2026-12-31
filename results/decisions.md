@@ -42,3 +42,19 @@ a different benchmark, and it would need a gold "unanswerable" label DocSpider d
 ship.
 
 **Reverse it in one line:** filter the scored set on `lossy == false`.
+
+## Decision 3 (Task 6): dev-task count is 614, not 569
+
+The earlier figure of 569 scoreable dev tasks came from the old gold pass, which
+capped execution at 10 s on a 1-vCPU machine and reported 45 dev tasks as errors
+(all `timeout`). Re-running those gold pipelines with a 60 s first-attempt budget
+on this machine shows all 45 complete in 1-52 ms (`task_delta_audit.json`,
+`newly_executable_tasks`). The frozen gold pass (`gold_answers_frozen.json`)
+confirms **0 dev errors**. Therefore all 614 dev tasks are scoreable and are used
+as the denominator for model evaluation.
+
+**Chosen:** use all 614 dev tasks; record the change from 569 → 614 with the
+reason (old 45 errors were environment timeouts, not gold-query defects).
+
+**Reverse it in one line:** filter the scored set on the 569-task subset if the
+old convention is required.

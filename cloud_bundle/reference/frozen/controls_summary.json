@@ -1,0 +1,220 @@
+{
+ "summary": {
+  "all": {
+   "all": {
+    "stale_pub": {
+     "correct": 3368,
+     "hard": 0,
+     "silent": 1233,
+     "n": 4601,
+     "accuracy": 73.2
+    },
+    "stale_ours": {
+     "correct": 3342,
+     "hard": 0,
+     "silent": 1259,
+     "n": 4601,
+     "accuracy": 72.64
+    },
+    "aware_pub": {
+     "correct": 4216,
+     "hard": 9,
+     "silent": 376,
+     "n": 4601,
+     "accuracy": 91.63
+    },
+    "aware_ours": {
+     "correct": 4203,
+     "hard": 9,
+     "silent": 389,
+     "n": 4601,
+     "accuracy": 91.35
+    }
+   },
+   "affected": {
+    "stale_pub": {
+     "correct": 357,
+     "hard": 0,
+     "silent": 1199,
+     "n": 1556,
+     "accuracy": 22.94
+    },
+    "stale_ours": {
+     "correct": 349,
+     "hard": 0,
+     "silent": 1207,
+     "n": 1556,
+     "accuracy": 22.43
+    },
+    "aware_pub": {
+     "correct": 1205,
+     "hard": 9,
+     "silent": 342,
+     "n": 1556,
+     "accuracy": 77.44
+    },
+    "aware_ours": {
+     "correct": 1203,
+     "hard": 9,
+     "silent": 344,
+     "n": 1556,
+     "accuracy": 77.31
+    }
+   },
+   "biting": {
+    "stale_pub": {
+     "correct": 8,
+     "hard": 0,
+     "silent": 1199,
+     "n": 1207,
+     "accuracy": 0.66
+    },
+    "stale_ours": {
+     "correct": 0,
+     "hard": 0,
+     "silent": 1207,
+     "n": 1207,
+     "accuracy": 0.0
+    },
+    "aware_pub": {
+     "correct": 863,
+     "hard": 7,
+     "silent": 337,
+     "n": 1207,
+     "accuracy": 71.5
+    },
+    "aware_ours": {
+     "correct": 861,
+     "hard": 7,
+     "silent": 339,
+     "n": 1207,
+     "accuracy": 71.33
+    }
+   }
+  },
+  "stable_only": {
+   "all": {
+    "stale_pub": {
+     "correct": 2557,
+     "hard": 0,
+     "silent": 966,
+     "n": 3523,
+     "accuracy": 72.58
+    },
+    "stale_ours": {
+     "correct": 2554,
+     "hard": 0,
+     "silent": 969,
+     "n": 3523,
+     "accuracy": 72.5
+    },
+    "aware_pub": {
+     "correct": 3232,
+     "hard": 7,
+     "silent": 284,
+     "n": 3523,
+     "accuracy": 91.74
+    },
+    "aware_ours": {
+     "correct": 3231,
+     "hard": 7,
+     "silent": 285,
+     "n": 3523,
+     "accuracy": 91.71
+    }
+   },
+   "affected": {
+    "stale_pub": {
+     "correct": 250,
+     "hard": 0,
+     "silent": 954,
+     "n": 1204,
+     "accuracy": 20.76
+    },
+    "stale_ours": {
+     "correct": 247,
+     "hard": 0,
+     "silent": 957,
+     "n": 1204,
+     "accuracy": 20.51
+    },
+    "aware_pub": {
+     "correct": 925,
+     "hard": 7,
+     "silent": 272,
+     "n": 1204,
+     "accuracy": 76.83
+    },
+    "aware_ours": {
+     "correct": 924,
+     "hard": 7,
+     "silent": 273,
+     "n": 1204,
+     "accuracy": 76.74
+    }
+   },
+   "biting": {
+    "stale_pub": {
+     "correct": 3,
+     "hard": 0,
+     "silent": 954,
+     "n": 957,
+     "accuracy": 0.31
+    },
+    "stale_ours": {
+     "correct": 0,
+     "hard": 0,
+     "silent": 957,
+     "n": 957,
+     "accuracy": 0.0
+    },
+    "aware_pub": {
+     "correct": 681,
+     "hard": 5,
+     "silent": 271,
+     "n": 957,
+     "accuracy": 71.16
+    },
+    "aware_ours": {
+     "correct": 680,
+     "hard": 5,
+     "silent": 272,
+     "n": 957,
+     "accuracy": 71.06
+    }
+   }
+  }
+ },
+ "actual_shares": {
+  "scenarios": 159,
+  "min": 0.142857,
+  "mean": 0.5175,
+  "max": 1.0,
+  "by_op": {
+   "remove": {
+    "n": 1090,
+    "min": 0.142857,
+    "mean": 0.4928,
+    "max": 0.866667
+   },
+   "rename": {
+    "n": 1131,
+    "min": 0.166667,
+    "mean": 0.5748,
+    "max": 1.0
+   },
+   "renest": {
+    "n": 1090,
+    "min": 0.166667,
+    "mean": 0.4849,
+    "max": 0.875
+   },
+   "retype": {
+    "n": 1290,
+    "min": 0.142857,
+    "mean": 0.5158,
+    "max": 1.0
+   }
+  }
+ }
+}

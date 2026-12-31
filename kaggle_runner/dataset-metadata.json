@@ -1,0 +1,10 @@
+{
+  "title": "DocSpider drift benchmark - prompts",
+  "id": "<kaggle-username>/docspider-drift-prompts",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "private": true
+}

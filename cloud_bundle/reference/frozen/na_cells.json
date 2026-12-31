@@ -1,0 +1,64 @@
+{
+ "grid": {
+  "databases": 159,
+  "ops": [
+   "rename",
+   "renest",
+   "retype",
+   "remove"
+  ],
+  "levels": [
+   10,
+   30,
+   50
+  ],
+  "cells": 1908
+ },
+ "na_count": 6,
+ "applicable_count": 1902,
+ "cells": [
+  {
+   "db_id": "real_estate_properties",
+   "op": "retype",
+   "level": 10,
+   "status": "NA",
+   "reason": "no queried numeric field; field_type=string; retype not applicable (grid fallback)"
+  },
+  {
+   "db_id": "real_estate_properties",
+   "op": "retype",
+   "level": 30,
+   "status": "NA",
+   "reason": "no queried numeric field; field_type=string; retype not applicable (grid fallback)"
+  },
+  {
+   "db_id": "real_estate_properties",
+   "op": "retype",
+   "level": 50,
+   "status": "NA",
+   "reason": "no queried numeric field; field_type=string; retype not applicable (grid fallback)"
+  },
+  {
+   "db_id": "wrestler",
+   "op": "retype",
+   "level": 10,
+   "status": "NA",
+   "reason": "no queried numeric field; field_type=string; retype not applicable (grid fallback)"
+  },
+  {
+   "db_id": "wrestler",
+   "op": "retype",
+   "level": 30,
+   "status": "NA",
+   "reason": "no queried numeric field; field_type=string; retype not applicable (grid fallback)"
+  },
+  {
+   "db_id": "wrestler",
+   "op": "retype",
+   "level": 50,
+   "status": "NA",
+   "reason": "no queried numeric field; field_type=string; retype not applicable (grid fallback)"
+  }
+ ],
+ "note": "grid levels are 10/30/50%; level 0 is the shared pristine baseline, not an operator cell"
+}
