@@ -1,0 +1,10 @@
+# BD-43 Schema-Drift Benchmark - Scoring Dependencies
+# Used for: migration, drift generation, gold freezing, grid evaluation, CSV export
+# GPU generation dependencies are in cloud_bundle/requirements-gpu.txt
+
+pymongo==4.20.3
+numpy==2.2.6
+pytest==9.0.2
+
+# Note: bson is included with pymongo
+# python-docx is only needed for updating Final_Report_Revised.docx (not in requirements)

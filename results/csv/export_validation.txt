@@ -1,0 +1,28 @@
+Export timestamp: 2026-12-31T17:27:35
+Project root: /home/rahul/Documents/curr_sem/BIGDATAANALYTICS/case_study/project/1_5015081050653591827/docspider-drift
+
+Input files:
+  results/revision/evaluation/mistral_grid_full.jsonl  (6717883 bytes, sha256=fb3b980dfcc1d16456917be0a7d8cfbeca9dd57c3b955f71b5bfbf3d58bb39a5)
+  results/revision/evaluation/mistral_grid_full_report.json  (57373 bytes, sha256=67fce00341c38d94d998a9640239bb0d336682ed0573cc90e63798472ecafcc4)
+  kaggle_runner/outputs_mistral.jsonl  (351858 bytes, sha256=369106d215bd073c741822dcb21b06db767516e8e82485ae58c53ca431252639)
+  kaggle_runner/prompts.jsonl  (833826 bytes, sha256=0bb88c52fa4c8b5c48e73e947ca22a94ec67af39772c81199b53433778512aca)
+  cloud_bundle/reference/dataset/dev.json  (570854 bytes, sha256=1a686844ce38fc018abd4836c2a84f7732da183b51fbe61026c4c4fc6fbe4ca4)
+
+Output files:
+  clean_baseline.csv: 614 rows x 41 cols, sha256=b0b45b6677dad3a67639b21970e66561b7893d11b49f73b5935c8ad178afc6c9
+  rename_experiment.csv: 1842 rows x 41 cols, sha256=cb4caa199126e89eb5b27a095438563457ca3111313f5ec046f17a8f30be7121
+  renest_experiment.csv: 1842 rows x 41 cols, sha256=57aa5e934dae17738d947eeaf79ddfe39d8422bcab5a0e69cd1a51af6c6782c4
+  retype_experiment.csv: 1836 rows x 41 cols, sha256=76c2f6b93796aa5a4c2192efb4d6ce1a3daad5543bbf9ca476eedbdbd73f8f97
+  remove_experiment.csv: 1842 rows x 41 cols, sha256=f1063c8d085a1fe8d9520ef8c075dafd3513f3672895369121d872d8c0720bf7
+  stale_control.csv: 7362 rows x 31 cols, sha256=cb979e3713b73b728e00cd3c48f36fe10ea033076f0fb9b03a4497aeec111caf
+  drift_aware_control.csv: 7362 rows x 31 cols, sha256=edd68bcf007518ef106a7e4aba6e25db3cd64e1e6c6575d7b0b984890e7df205
+
+Validation status: PASSED
+NA cells: 3 (real_estate_properties retype 10/30/50)
+Unavailable fields (intentionally empty):
+  - rewritten_gold_query (not persisted in artifacts; drift-aware rewritten query text was not saved)
+  - prediction_execution_summary (sum_ours) only for clean-cell rows
+  - clean_* columns only populated for drift-cell rows
+  - cell n_docs/n_v2/selected_ids_sha256/mutation_check: null for clean cells
+  - model column empty for control CSVs (controls are model-independent)
+  - control_frozen_published_verdict: only for controls

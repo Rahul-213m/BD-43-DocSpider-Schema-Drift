@@ -1,3 +1,83 @@
+# Python
 __pycache__/
 *.pyc
-results/revision/
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Secrets and credentials
+*.pem
+*.key
+*.env
+*.env.*
+
+# Model weights and checkpoints
+model_weights/
+checkpoints/
+wandb/
+mlruns/
+
+# Large archives and backups (excluded from repo)
+*.zip
+project_complete/
+project_complete.zip
+submission.zip
+cloud_bundle/cloud_bundle.zip
+kaggle_runner/kaggle_run.zip
+
+# Database dumps (excluded - restore from DocSpider source)
+cloud_bundle/data/clean_databases/
+cloud_bundle/reference/dataset/
+
+# Kaggle scratch files
+kaggle_runner/debug_out.json
+kaggle_runner/newnotebook.ipynb
+kaggle_runner/score_report_mistral.json
+
+# Results: superseded intermediates (kept out of curated submission)
+results/revision/env/
+results/revision/score_report_mistral.json
+results/revision/score_report_mistral_revision.json
+results/revision/repro/*.json
+!results/revision/repro/manifest_a.json
+!results/revision/repro/manifest_b.json
+results/revision/evaluation/dummy_end_to_end.json
+results/revision/evaluation/dummy_end_to_end.md
+results/revision/evaluation/fast_gold_prediction.json
+results/revision/evaluation/fast_gold_prediction.md
+results/revision/evaluation/fixture_matrix.json
+results/revision/evaluation/grid_smoke_2db.json
+results/revision/evaluation/parser_coverage.json
+results/revision/evaluation/verification_report.json
+results/revision/frozen/*.jsonl
+results/revision/frozen/drift_tie_flags.json
+results/revision/frozen/task_delta_audit.json
+results/revision/frozen/tasks_runB.json
+results/revision/frozen/unstable_pristine.json
+results/revision/repro/*.jsonl
+
+# Documentation build artifacts
+*.pdf
+*.docx
+!Final_Report_Revised.docx
